@@ -32,9 +32,13 @@ location / {
 mysql -u root -p
 
 `mysql>​create database shadowsocks;  `
+
 `> use shadowsocks;`
+
 `> source /var/www/ss-panel/db-160409.sql;`
+
 `> flush privileges;`
+
 `> exit;`
 
 php xcat migrate
